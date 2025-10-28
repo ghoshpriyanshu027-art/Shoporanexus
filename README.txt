@@ -1,0 +1,1 @@
+Shopora Nexus v2 demo site (static). Upload folder contents to Netlify Drop (https://app.netlify.com/drop) to deploy. This is a demo site for academic use. Contains 100 sample products.
